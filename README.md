@@ -7,7 +7,7 @@ Optional presets for the [Skeeto](https://github.com/regoists/Skeeto) client enh
 ## Downloads / 下载
 
 - **Skeeto Core / 核心程序:** [Core releases / 核心下载](https://github.com/regoists/Skeeto/releases).
-- **Preset assets / 预设素材:** No GitHub asset bundle has been published yet. Approved bundles will be attached to this repository's [Releases](https://github.com/regoists/Skeeto-Assets/releases), with a separate version, compatible core version, and SHA-256. 目前尚无 GitHub 素材附件；正式素材包会在此仓库单独发布，注明兼容版本及校验值。
+- **Preset assets / 预设素材:** [Latest asset release / 最新素材包](https://github.com/regoists/Skeeto-Assets/releases/latest) · [Download VPK / 下载 VPK](https://github.com/regoists/Skeeto-Assets/releases/download/untagged-21a7bb667bf3eb95941a/zzz_Skeeto_Preset_Assets_2026.12.06.vpk).
 
 ## Install / 安装
 
