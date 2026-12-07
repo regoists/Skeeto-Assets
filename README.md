@@ -5,4 +5,4 @@
 
 先装核心，再把 VPK 放进游戏的 `left4dead2/addons/`。
 
-Skeeto Core: [GPL-3.0](https://github.com/regoists/Skeeto/blob/main/LICENSE)
+[GPL-3.0](LICENSE)，第三方素材沿用原授权。 / Third-party assets retain their original licenses.
