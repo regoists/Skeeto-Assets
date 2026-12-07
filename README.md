@@ -11,9 +11,9 @@ Optional presets for the [Skeeto](https://github.com/regoists/Skeeto) client enh
 
 ## Install / 安装
 
-Install Skeeto Core first. For a GitHub bundle, follow its release notes and put the supplied VPK into the game's \`left4dead2/addons/\` folder. Do not install the same pack via both Workshop and a manual VPK. Keep your own presets in a separate VPK.
+Install Skeeto Core first. For a GitHub bundle, follow its release notes and put the supplied VPK into the game's `left4dead2/addons/` folder. Do not install the same pack via both Workshop and a manual VPK. Keep your own presets in a separate VPK.
 
-请先安装 Skeeto 核心。使用 GitHub 素材包时，按对应发布说明把 VPK 放入游戏的 \`left4dead2/addons/\`。同一套素材不要同时订阅工坊和手动安装；自制素材请单独封包。
+请先安装 Skeeto 核心。使用 GitHub 素材包时，按对应发布说明把 VPK 放入游戏的 `left4dead2/addons/`。同一套素材不要同时订阅工坊和手动安装；自制素材请单独封包。
 
 ## Credits and licenses / 署名与授权
 
