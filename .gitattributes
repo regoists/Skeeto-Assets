@@ -1,0 +1,2 @@
+# Keep the loose pack byte-for-byte identical to the VPK payload.
+/assets/** -text

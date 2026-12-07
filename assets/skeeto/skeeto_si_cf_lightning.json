@@ -1,0 +1,104 @@
+{
+  "id": "si_cf_lightning",
+  "name": "特感 · CF落雷",
+  "channel": "si",
+  "sort": 21,
+  "streak": { "enabled": true, "wrap": 10, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/bf1/hit",
+    "particle": "skeeto_impact_electric_Pu",
+    "sound": "skeeto/ci/ow/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/1kill.mp3",
+    "world": true
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/ow/headshot",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/headshot.mp3",
+    "world": true
+  },
+  "melee": {
+    "priority": 110,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/knifed.mp3",
+    "world": true
+  },
+  "streak_1": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/1kill.mp3",
+    "world": true
+  },
+  "streak_2": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/2kill.mp3",
+    "world": true
+  },
+  "streak_3": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/3kill.mp3",
+    "world": true
+  },
+  "streak_4": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/4kill.mp3",
+    "world": true
+  },
+  "streak_5": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/5kill.mp3",
+    "world": true
+  },
+  "streak_6": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/6kill.mp3",
+    "world": true
+  },
+  "streak_7": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/7kill.mp3",
+    "world": true
+  },
+  "streak_8": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/8kill.mp3",
+    "world": true
+  },
+  "streak_9": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/9kill.mp3",
+    "world": true
+  },
+  "streak_10": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "skeeto_impact_Lightning1_Pu",
+    "sound": "skeeto/si/cf/10kill.mp3",
+    "world": true
+  }
+}

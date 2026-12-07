@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$basetexture" "l4n_cs2killfeed/killfeed/iconsheet"
+ "$translucent" "1"
+ "$vertexalpha" "1"
+ "$vertexcolor" "1"
+ "$ignorez" "1"
+ "$nofog" "1"
+}

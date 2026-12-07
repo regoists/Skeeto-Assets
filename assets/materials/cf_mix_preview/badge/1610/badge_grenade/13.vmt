@@ -1,0 +1,11 @@
+"MonitorScreen"
+{
+"$basetexture" "cf_mix_preview/badge/604361c71b1adf3cdeaf1872"
+"$translucent" "1"
+"$ignorez" "1"
+"$nofog" "1"
+"$contrast" "0"
+"$saturation" "1"
+"$tint" "[1 1 1]"
+"$basetexturetransform" "center 0 0 scale 2.1244813 3.5164835 rotate 0 translate -0.5618257 -2.3120879"
+}

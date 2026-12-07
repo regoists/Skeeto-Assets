@@ -1,0 +1,17 @@
+patch
+{
+	include "materials/skeeto/ci/overhaul/shared_shader.vmt"
+	insert
+	{
+		$basetexture "skeeto/ci/overhaul/headshot"
+		$translucent 1
+		$basetexturetransform "center .5 .5 scale 20 12.5 rotate 0 translate 0 0"
+
+		$my_type 4
+		$frame_rate 37
+		$start_frame 0
+		$end_frame 10
+		$no_loop 1
+		$duration 0
+	}
+}

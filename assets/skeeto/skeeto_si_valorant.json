@@ -1,0 +1,61 @@
+{
+  "id": "si_valorant",
+  "name": "特感 · 瓦罗兰特",
+  "channel": "si",
+  "sort": 10,
+  "streak": { "enabled": true, "wrap": 6, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/ow/hit",
+    "particle": "",
+    "sound": "skeeto/ci/ow/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_1kill",
+    "sound": "skeeto/si/valorant/1kill.mp3"
+  },
+  "streak_1": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_1kill",
+    "sound": "skeeto/si/valorant/1kill.mp3"
+  },
+  "streak_2": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_2kill",
+    "sound": "skeeto/si/valorant/2kill.mp3"
+  },
+  "streak_3": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_3kill",
+    "sound": "skeeto/si/valorant/3kill.mp3"
+  },
+  "streak_4": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_4kill",
+    "sound": "skeeto/si/valorant/4kill.mp3"
+  },
+  "streak_5": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_5kill",
+    "sound": "skeeto/si/valorant/5kill.mp3"
+  },
+  "streak_6": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_5kill",
+    "sound": "skeeto/si/valorant/5kill.mp3"
+  },
+  "streak_default": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_wllt_5kill",
+    "sound": "skeeto/si/valorant/5kill.mp3"
+  }
+}

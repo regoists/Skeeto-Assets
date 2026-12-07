@@ -1,0 +1,56 @@
+{
+
+  "id": "si_love",
+
+  "name": "特感 · 爱心冲击",
+
+  "channel": "si",
+
+  "sort": 40,
+
+  "streak": { "enabled": false, "wrap": 0, "priority": 0 },
+
+  "hit": {
+
+    "priority": 0,
+
+    "overlay": "skeeto/ci/ow/hit",
+
+    "particle": "skeeto_impact_SLove_P+W",
+
+    "sound": "skeeto/ci/apex/hit.mp3",
+
+    "world": true
+
+  },
+
+  "kill": {
+
+    "priority": 10,
+
+    "overlay": "skeeto/ci/ow/kill",
+
+    "particle": "skeeto_I_EXP_Love2_pink",
+
+    "sound": "skeeto/si/love/kill.mp3",
+
+    "world": true
+
+  },
+
+  "headshot": {
+
+    "priority": 100,
+
+    "overlay": "skeeto/ci/ow/headshot",
+
+    "particle": "skeeto_I_EXP_Love2_pink",
+
+    "sound": "skeeto/si/love/headshot.mp3",
+
+    "world": true
+
+  }
+
+}
+

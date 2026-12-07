@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+    "$basetexture" "l4n_cs2killfeed/killfeed/headshot"
+    "$translucent" "1"
+    "$vertexcolor" "1"
+    "$vertexalpha" "1"
+    "$ignorez" "1"
+    "$nofog" "1"
+    "$nolod" "1"
+}

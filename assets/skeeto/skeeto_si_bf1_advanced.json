@@ -1,0 +1,27 @@
+{
+  "id": "si_bf1_advanced",
+  "name": "特感 · 战地1Advanced",
+  "channel": "si",
+  "sort": 61,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/bf1/hit",
+    "particle": "",
+    "sound": "skeeto/ci/bf1/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/bf1/kill",
+    "particle": "bf1_kill_icon",
+    "sound": "skeeto/ci/bf1/kill.mp3",
+    "world": true
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/bf1/headshot",
+    "particle": "bf1_headshot_icon",
+    "sound": "skeeto/ci/bf1/headshot.mp3",
+    "world": true
+  }
+}

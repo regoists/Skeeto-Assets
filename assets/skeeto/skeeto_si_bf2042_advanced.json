@@ -1,0 +1,27 @@
+{
+  "id": "si_bf2042_advanced",
+  "name": "特感 · 战地2042Advanced",
+  "channel": "si",
+  "sort": 62,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/bf1/hit",
+    "particle": "",
+    "sound": "skeeto/ci/bf1/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/bf1/kill",
+    "particle": "bf2042_kill_icon",
+    "sound": "skeeto/ci/bf2042/kill.mp3",
+    "world": true
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/bf1/headshot",
+    "particle": "bf2042_headshot_icon",
+    "sound": "skeeto/ci/bf2042/headshot.mp3",
+    "world": true
+  }
+}

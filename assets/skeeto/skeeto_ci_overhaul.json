@@ -1,0 +1,25 @@
+{
+  "id": "overhaul",
+  "name": "普感 · Overhaul",
+  "channel": "ci",
+  "sort": 40,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/overhaul/hit",
+    "particle": "",
+    "sound": "skeeto/ci/overhaul/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/overhaul/kill",
+    "particle": "",
+    "sound": "skeeto/ci/overhaul/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/overhaul/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/overhaul/headshot.mp3"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ci_ow",
+  "name": "普感 · OW",
+  "channel": "ci",
+  "sort": 10,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/ow/hit",
+    "particle": "",
+    "sound": "skeeto/ci/ow/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "",
+    "sound": "skeeto/ci/ow/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/ow/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/ow/headshot.mp3"
+  }
+}

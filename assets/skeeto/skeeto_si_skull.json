@@ -1,0 +1,70 @@
+{
+  "id": "si_skull",
+  "name": "特感  动态骷髅",
+  "channel": "si",
+  "sort": 210,
+  "streak": {
+    "enabled": false,
+    "wrap": 0,
+    "priority": 10
+  },
+  "hit": {
+    "priority": 0,
+    "overlay_sequence": [
+      "skeeto/skull/hit/frame_00",
+      "skeeto/skull/hit/frame_01",
+      "skeeto/skull/hit/frame_02",
+      "skeeto/skull/hit/frame_03",
+      "skeeto/skull/hit/frame_04",
+      "skeeto/skull/hit/frame_05",
+      "skeeto/skull/hit/frame_06",
+      "skeeto/skull/hit/frame_07",
+      "skeeto/skull/hit/frame_08",
+      "skeeto/skull/hit/frame_09"
+    ],
+    "overlay_step_ms": 32,
+    "overlay_ms": 340,
+    "particle": "",
+    "sound": "skeeto/skull/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay_sequence": [
+      "skeeto/skull/kill/frame_00",
+      "skeeto/skull/kill/frame_01",
+      "skeeto/skull/kill/frame_02",
+      "skeeto/skull/kill/frame_03",
+      "skeeto/skull/kill/frame_04",
+      "skeeto/skull/kill/frame_05",
+      "skeeto/skull/kill/frame_06",
+      "skeeto/skull/kill/frame_07",
+      "skeeto/skull/kill/frame_08",
+      "skeeto/skull/kill/frame_09",
+      "skeeto/skull/kill/frame_10"
+    ],
+    "overlay_step_ms": 32,
+    "overlay_ms": 1080,
+    "particle": "",
+    "sound": "skeeto/skull/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay_sequence": [
+      "skeeto/skull/headshot/frame_00",
+      "skeeto/skull/headshot/frame_01",
+      "skeeto/skull/headshot/frame_02",
+      "skeeto/skull/headshot/frame_03",
+      "skeeto/skull/headshot/frame_04",
+      "skeeto/skull/headshot/frame_05",
+      "skeeto/skull/headshot/frame_06",
+      "skeeto/skull/headshot/frame_07",
+      "skeeto/skull/headshot/frame_08",
+      "skeeto/skull/headshot/frame_09",
+      "skeeto/skull/headshot/frame_10"
+    ],
+    "overlay_step_ms": 32,
+    "overlay_ms": 1080,
+    "particle": "",
+    "sound": "skeeto/skull/headshot.mp3"
+  }
+}

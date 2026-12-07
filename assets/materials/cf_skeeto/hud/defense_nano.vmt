@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+"$basetexture" "cf_skeeto/hud/defense_nano"
+"$translucent" "1"
+"$vertexcolor" "1"
+"$vertexalpha" "1"
+"$ignorez" "1"
+"$nofog" "1"
+}

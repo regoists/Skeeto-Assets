@@ -1,0 +1,25 @@
+{
+  "id": "ci_l4d2",
+  "name": "普感 · L4D2",
+  "channel": "ci",
+  "sort": 50,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/l4d2/hit",
+    "particle": "",
+    "sound": "skeeto/ci/l4d2/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/l4d2/kill",
+    "particle": "",
+    "sound": "skeeto/ci/l4d2/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/l4d2/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/l4d2/headshot.mp3"
+  }
+}

@@ -1,0 +1,121 @@
+# Skeeto 命中反馈 DIY 规范（范本）
+
+前缀：`skeeto`
+
+## 目录结构
+
+```
+left4dead2/skeeto/          ← 样式 JSON（唯一扫描位置；文件名 skeeto_*.json）
+  skeeto_<id>.json
+materials/skeeto/
+  ci/<style>/{hit,kill,headshot,melee}.vmt|.vtf
+  si/<style>/...
+  ff/{light,heavy}.vmt|.vtf
+  effects/<event>.vmt|.vtf
+  skull/{hit,kill,headshot}/frame_XX.vmt|.vtf   ← 可选：动态 overlay 序列帧
+sound/skeeto/
+  ci|si|ff|skull/...
+particles/
+  *.pcf                     ← 粒子定义（仍可在 addon VPK 内）
+  skeeto_particles.txt      ← 短清单（可选）
+  necola_skeeto_killfeed.txt ← Necola customParticleManifest 用（推荐）
+```
+
+> 材质 / 音效 / PCF 仍可打在 addon VPK 里。  
+> **样式 JSON 只认** `left4dead2/skeeto/skeeto_*.json`（不再扫 `particles/`，也不再读 VPK 内 JSON）。  
+> 发行素材包可额外附带 `skeeto/` 与 `particle_manifest/`（刻意为之，供安装器拷入游戏目录）。
+
+> 完整 `particles_manifest.txt` 优先由安装器写入松散目录；请勿用过短 stub 覆盖游戏粒子清单。
+
+## JSON 清单
+
+文件名：`skeeto_*.json`  
+路径：**仅** `left4dead2/skeeto/`（松散目录）
+
+| 字段 | 说明 |
+|------|------|
+| id | 唯一 ID，菜单与设置保存用 |
+| name | 显示名 |
+| channel | `ci` / `si` / `ff` / `fx` |
+| sort | 菜单排序（越小越靠前） |
+| streak.enabled / wrap | 连杀；wrap=0 不循环 |
+| hit / kill / headshot / melee | 事件块 |
+| streak_N / streak_default | 连杀档 |
+| 其它 key | 命名事件（fx 通道：skeet/crown/...） |
+
+每个事件块可含：
+
+- `overlay`：`r_screenoverlay` 路径（无 `materials/`、无扩展名）
+- `overlay_sequence`：**可选**，多帧 overlay 路径数组（最多 12）；有序列时按帧播放，可与单张 `overlay` 二选一（有序列优先）
+- `overlay_step_ms`：**可选**，序列每帧间隔毫秒（约 0–1000）；不写走实现默认。总时长仍可由 `overlay_ms` 限制
+- `particle`：`DispatchParticleEffect` 效果名（空=不播）
+- `particles`：**可选**。额外粒子效果名数组（最多 8 个）。与 `particle` **一并** Dispatch，坐标/`world` 规则相同。不写则行为与旧版完全一致  
+  - 例：`"particle": "root_a", "particles": ["root_b", "root_c"]`  
+  - 也可只写 `particles`、不写 `particle`
+- `sound`：`play` / EmitSound 相对 `sound/` 的路径（**mp3 / wav** 均可）
+- `sounds`：**可选**。额外音效路径数组（最多 8 个）。有 `sounds` 时从 `sounds` +（若有）`sound` 里**随机选一个**播放；不写则仍只播 `sound`  
+- `priority`：同帧竞争时数值更大者胜
+- `world`：`true`=世界坐标生成；默认 false=屏幕空间 (0,0,0)
+- `overlay_ms`：**可选**。全屏 overlay 显示时长（毫秒）。不写或 `0` = 用 DLL 默认  
+  - 默认：`hit` ≈ 110ms；`kill` / `headshot` / `melee` / 连杀 ≈ 240ms；特殊击杀 fx ≈ 260ms  
+  - 别名（任选其一即可）：`duration`、`overlay_duration`  
+  - 范围建议 40–5000；只影响 `r_screenoverlay`，**不影响**粒子自身生命周期
+
+> 兼容说明：旧 JSON **字段**不写 `overlay_ms` / `overlay_sequence` / `overlay_step_ms` / `particles` / `sounds` 仍有效。  
+> **路径不兼容**：曾放在 `particles/` 或 VPK 内的 JSON 需挪到 `left4dead2/skeeto/`。
+
+### 可选时长示例
+
+```json
+"hit": {
+  "overlay": "skeeto/ci/ow/hit",
+  "sound": "skeeto/ci/ow/hit.mp3",
+  "priority": 0,
+  "overlay_ms": 90
+}
+```
+
+### 动态 overlay 序列（可选）
+
+```json
+"hit": {
+  "overlay_sequence": [
+    "skeeto/skull/hit/frame_00",
+    "skeeto/skull/hit/frame_01",
+    "skeeto/skull/hit/frame_02"
+  ],
+  "overlay_step_ms": 32,
+  "overlay_ms": 340,
+  "sound": "skeeto/skull/hit.mp3",
+  "priority": 0
+}
+```
+
+### 多粒子示例（可选）
+
+```json
+"kill": {
+  "particle": "skeeto_impact_Lightning1_Pu",
+  "particles": ["xx3_c_env3_Lightning_Impact-Pu"],
+  "world": true,
+  "priority": 10
+}
+```
+
+## 优先级建议
+
+- melee 110 / headshot 100 / streak|kill 10 / hit 0
+- 无连杀的样式：`streak.enabled=false`，只写 kill/headshot/melee
+
+## 分发
+
+- 样式 JSON：放到游戏 `left4dead2/skeeto/`（安装器会从包内 `loose/skeeto` 拷入）  
+- 材质 / 音效 / PCF：仍推荐打成 addon VPK  
+
+## 世界特殊击杀材质注意
+
+materials/skeeto/effects/*.vmt 必须用 SpriteCard，且 $basetexture 与 VTF 同目录，例如：
+"" "skeeto/effects/rock_skeet"。
+粒子编辑器改 material 路径后，进游戏紫黑格通常就是 basetexture 仍指向旧的 effects/...。
+
+特殊击杀 JSON（channel=fx）同样支持 overlay + particle：有内容就触发，空则跳过。

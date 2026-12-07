@@ -1,0 +1,16 @@
+"UnlitGeneric"
+{
+	"$basetexture" "skeeto/ci/bf1/kill"
+	"$additive" "1"
+	"$basetexturetransform" "center .5 .5 scale 24 12 rotate 0 translate 0 0"
+	"$nodecal" "1"
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 25
+		}
+	}
+}

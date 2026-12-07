@@ -1,0 +1,9 @@
+SpriteCard
+{
+$basetexture "skeeto_P_impact/xx_AS_Explosion3"
+
+$OVERBRIGHTFACTOR 4
+$nocull 1
+$additive 1
+$ignorez 1
+}

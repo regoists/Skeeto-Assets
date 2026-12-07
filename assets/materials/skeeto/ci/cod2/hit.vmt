@@ -1,0 +1,14 @@
+"UnlitGeneric"
+{
+	"$basetexture" "skeeto/ci/cod2/hit"
+	"$additive" "1"
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 30
+		}
+	}
+}

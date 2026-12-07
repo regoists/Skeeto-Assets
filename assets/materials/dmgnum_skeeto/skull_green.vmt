@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+"$basetexture" "dmgnum_skeeto/skull_green"
+"$translucent" "1"
+"$vertexcolor" "1"
+"$vertexalpha" "1"
+"$ignorez" "1"
+"$nofog" "1"
+}

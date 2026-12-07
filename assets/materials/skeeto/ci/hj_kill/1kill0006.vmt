@@ -1,0 +1,13 @@
+"UnlitGeneric" 
+{ 
+"$basetexture" "skeeto/ci/hj_kill/1kill0006" 
+"$basetexturetransform" "center .5 .5 scale 4 2.59615384615 rotate 0 translate -0.015 -0.798076923077" 
+"$translucent" "1" 
+"$alpha" "1" 
+"$additive" "0" 
+"$color2" "[1.15 1.15 1.15]" 
+"$ignorez" "1" 
+"$nolod" "1" 
+"$nomip" "1" 
+"$nofullbright" "1" 
+} 

@@ -1,0 +1,25 @@
+{
+  "id": "ci_apex",
+  "name": "普感 · Apex",
+  "channel": "ci",
+  "sort": 20,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/apex/hit",
+    "particle": "",
+    "sound": "skeeto/ci/apex/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/apex/kill",
+    "particle": "",
+    "sound": "skeeto/ci/apex/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/apex/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/apex/headshot.mp3"
+  }
+}

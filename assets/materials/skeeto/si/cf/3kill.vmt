@@ -1,0 +1,8 @@
+spritecard
+{
+	$basetexture "skeeto/si/cf/3kill"
+	$depthblend 0
+	$blendframes 0
+	$translucent 1
+	$ignorez 1
+}

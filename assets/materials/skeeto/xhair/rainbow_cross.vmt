@@ -1,0 +1,25 @@
+"UnlitGeneric"
+{
+	"$basetexture" "skeeto/xhair/rainbow_cross"
+	"$additive" "1"
+
+	"$detail" "vgui/hud/lg_rainbow"
+	"$detailscale" "1"
+	"$detailblendmode" "8"
+
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar" "$basetexture"
+			"animatedTextureFrameNumVar" "$frame"
+			"animatedTextureFrameRate" "60"
+		}
+		"AnimatedTexture"
+		{
+			"animatedTextureVar" "$detail"
+			"animatedTextureFrameNumVar" "$detailframe"
+			"animatedTextureFrameRate" "20"
+		}
+	}
+}

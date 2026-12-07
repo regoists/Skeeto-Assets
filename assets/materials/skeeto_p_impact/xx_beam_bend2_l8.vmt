@@ -1,0 +1,8 @@
+SpriteCard
+{
+$basetexture "skeeto_P_impact/xx_beam_bend2"
+$additive 1
+$translucent 1
+$splinetype 2
+$overbrightfactor 8
+}

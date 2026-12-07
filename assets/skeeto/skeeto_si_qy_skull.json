@@ -1,0 +1,303 @@
+{
+    "id":  "si_qy_skull",
+    "name":  "特感 · CF晴雅落雷_skull",
+    "channel":  "si",
+    "sort":  23,
+    "streak":  {
+                   "priority":  10,
+                   "wrap":  10,
+                   "enabled":  true
+               },
+    "hit":  {
+                "priority":  0,
+                "overlay_sequence":  [
+                                         "skeeto/skull/hit/frame_00",
+                                         "skeeto/skull/hit/frame_01",
+                                         "skeeto/skull/hit/frame_02",
+                                         "skeeto/skull/hit/frame_03",
+                                         "skeeto/skull/hit/frame_04",
+                                         "skeeto/skull/hit/frame_05",
+                                         "skeeto/skull/hit/frame_06",
+                                         "skeeto/skull/hit/frame_07",
+                                         "skeeto/skull/hit/frame_08",
+                                         "skeeto/skull/hit/frame_09"
+                                     ],
+                "overlay_step_ms":  32,
+                "overlay_ms":  340,
+                "particle":  "skeeto_impact_electric_Pu",
+                "sound":  "skeeto/si/qy/hit.mp3"
+            },
+    "kill":  {
+                 "priority":  10,
+                 "overlay_sequence":  [
+                                          "skeeto/skull/kill/frame_00",
+                                          "skeeto/skull/kill/frame_01",
+                                          "skeeto/skull/kill/frame_02",
+                                          "skeeto/skull/kill/frame_03",
+                                          "skeeto/skull/kill/frame_04",
+                                          "skeeto/skull/kill/frame_05",
+                                          "skeeto/skull/kill/frame_06",
+                                          "skeeto/skull/kill/frame_07",
+                                          "skeeto/skull/kill/frame_08",
+                                          "skeeto/skull/kill/frame_09",
+                                          "skeeto/skull/kill/frame_10"
+                                      ],
+                 "overlay_step_ms":  32,
+                 "overlay_ms":  1080,
+                 "particle":  "skeeto_impact_Lightning1_Pu",
+                 "sound":  "skeeto/si/qy/kill.mp3",
+                 "world":  true
+             },
+    "headshot":  {
+                     "priority":  100,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/headshot/frame_00",
+                                              "skeeto/skull/headshot/frame_01",
+                                              "skeeto/skull/headshot/frame_02",
+                                              "skeeto/skull/headshot/frame_03",
+                                              "skeeto/skull/headshot/frame_04",
+                                              "skeeto/skull/headshot/frame_05",
+                                              "skeeto/skull/headshot/frame_06",
+                                              "skeeto/skull/headshot/frame_07",
+                                              "skeeto/skull/headshot/frame_08",
+                                              "skeeto/skull/headshot/frame_09",
+                                              "skeeto/skull/headshot/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qyheadshot.mp3",
+                     "world":  true
+                 },
+    "melee":  {
+                  "priority":  110,
+                  "overlay_sequence":  [
+                                           "skeeto/skull/kill/frame_00",
+                                           "skeeto/skull/kill/frame_01",
+                                           "skeeto/skull/kill/frame_02",
+                                           "skeeto/skull/kill/frame_03",
+                                           "skeeto/skull/kill/frame_04",
+                                           "skeeto/skull/kill/frame_05",
+                                           "skeeto/skull/kill/frame_06",
+                                           "skeeto/skull/kill/frame_07",
+                                           "skeeto/skull/kill/frame_08",
+                                           "skeeto/skull/kill/frame_09",
+                                           "skeeto/skull/kill/frame_10"
+                                       ],
+                  "overlay_step_ms":  32,
+                  "overlay_ms":  1080,
+                  "particle":  "skeeto_impact_Lightning1_Pu",
+                  "sound":  "skeeto/si/qy/qymeele.mp3",
+                  "world":  true
+              },
+    "streak_1":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/kill.mp3",
+                     "world":  true
+                 },
+    "streak_2":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill2.mp3",
+                     "world":  true
+                 },
+    "streak_3":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill3.mp3",
+                     "world":  true
+                 },
+    "streak_4":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill4.mp3",
+                     "world":  true
+                 },
+    "streak_5":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill5.mp3",
+                     "world":  true
+                 },
+    "streak_6":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill6.mp3",
+                     "world":  true
+                 },
+    "streak_7":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill7.mp3",
+                     "world":  true
+                 },
+    "streak_8":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/qykill8.mp3",
+                     "world":  true
+                 },
+    "streak_9":  {
+                     "priority":  10,
+                     "overlay_sequence":  [
+                                              "skeeto/skull/kill/frame_00",
+                                              "skeeto/skull/kill/frame_01",
+                                              "skeeto/skull/kill/frame_02",
+                                              "skeeto/skull/kill/frame_03",
+                                              "skeeto/skull/kill/frame_04",
+                                              "skeeto/skull/kill/frame_05",
+                                              "skeeto/skull/kill/frame_06",
+                                              "skeeto/skull/kill/frame_07",
+                                              "skeeto/skull/kill/frame_08",
+                                              "skeeto/skull/kill/frame_09",
+                                              "skeeto/skull/kill/frame_10"
+                                          ],
+                     "overlay_step_ms":  32,
+                     "overlay_ms":  1080,
+                     "particle":  "skeeto_impact_Lightning1_Pu",
+                     "sound":  "skeeto/si/qy/kill.mp3",
+                     "world":  true
+                 },
+    "streak_10":  {
+                      "priority":  10,
+                      "overlay_sequence":  [
+                                               "skeeto/skull/kill/frame_00",
+                                               "skeeto/skull/kill/frame_01",
+                                               "skeeto/skull/kill/frame_02",
+                                               "skeeto/skull/kill/frame_03",
+                                               "skeeto/skull/kill/frame_04",
+                                               "skeeto/skull/kill/frame_05",
+                                               "skeeto/skull/kill/frame_06",
+                                               "skeeto/skull/kill/frame_07",
+                                               "skeeto/skull/kill/frame_08",
+                                               "skeeto/skull/kill/frame_09",
+                                               "skeeto/skull/kill/frame_10"
+                                           ],
+                      "overlay_step_ms":  32,
+                      "overlay_ms":  1080,
+                      "particle":  "skeeto_impact_Lightning1_Pu",
+                      "sound":  "skeeto/si/qy/kill.mp3",
+                      "world":  true
+                  }
+}

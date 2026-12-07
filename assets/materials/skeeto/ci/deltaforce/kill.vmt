@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+	"$basetexture" "skeeto/ci/deltaforce/kill"
+	"$basetexturetransform" "center .5 .5 scale 16 16 rotate 0 translate 0 0"
+	"$additive" "1"
+}

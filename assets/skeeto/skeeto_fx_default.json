@@ -1,0 +1,77 @@
+{
+  "id": "fx_default",
+  "name": "特殊击杀 · 默认",
+  "channel": "fx",
+  "sort": 10,
+  "streak": { "enabled": false, "wrap": 0, "priority": 0 },
+  "crit_text": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "",
+    "sound": "",
+    "world": true
+  },
+  "level": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "level",
+    "sound": "",
+    "world": true
+  },
+  "crown": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "crown",
+    "sound": "",
+    "world": true
+  },
+  "melee_crown": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "melee_crown",
+    "sound": "",
+    "world": true
+  },
+  "perfect_crown": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "perfect_crown",
+    "sound": "",
+    "world": true
+  },
+  "tongue_cut": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "tongue_cut",
+    "sound": "",
+    "world": true
+  },
+  "skeet": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "skeet",
+    "sound": "",
+    "world": true
+  },
+  "melee_skeet": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "melee_skeet",
+    "sound": "",
+    "world": true
+  },
+  "headshot_skeet": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "headshot_skeet",
+    "sound": "",
+    "world": true
+  },
+  "rock_skeet": {
+    "priority": 0,
+    "overlay": "",
+    "particle": "rock_skeet",
+    "sound": "",
+    "world": true
+  }
+}

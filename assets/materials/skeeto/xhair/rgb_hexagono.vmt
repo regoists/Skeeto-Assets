@@ -1,0 +1,35 @@
+"UnlitGeneric"
+{
+	"$basetexture"	"skeeto/xhair/rgb_hexagono"
+	"$translucent"	"1"
+	"$vertexalpha"	"1"
+	"$vertexcolor"	"1"
+	"$color"	"[1 1 1]"
+	"Proxies"
+	{
+		"Sine"
+		{
+			"sinemin"	"0.12"
+			"sinemax"	"1"
+			"sineperiod"	"3.0"
+			"timeoffset"	"0.0000"
+			"resultVar"	"$color[0]"
+		}
+		"Sine"
+		{
+			"sinemin"	"0.12"
+			"sinemax"	"1"
+			"sineperiod"	"3.0"
+			"timeoffset"	"1.0000"
+			"resultVar"	"$color[1]"
+		}
+		"Sine"
+		{
+			"sinemin"	"0.12"
+			"sinemax"	"1"
+			"sineperiod"	"3.0"
+			"timeoffset"	"2.0000"
+			"resultVar"	"$color[2]"
+		}
+	}
+}

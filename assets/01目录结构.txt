@@ -1,0 +1,189 @@
+Skeeto预设素材包/                          ← Skeeto 预设素材 VPK 根目录（addon 名建议 zzz 前缀）
+
+├── 00重要说明_readme.txt                   ← 安装与粒子平台冲突说明（先看）
+├── 01目录结构.txt                          ← 本文件
+├── 02不写addoninfo是为了让模组优先级更高，模组名字前缀zzz也是出于这个考虑.txt
+├── 03命中反馈制作规范standard.txt           ← 素材规范
+
+├── skeeto/                                 ← 样式 JSON（1.1.10+ 统一放此目录）
+│   ├── skeeto_cf_mix_preview_ci.json       ← 「恶魔之兽」普感击杀图标与配音
+│   ├── skeeto_cf_mix_preview_si.json       ← 「恶魔之兽」特感击杀图标与配音
+│   ├── skeeto_ci_apex.json
+│   ├── skeeto_ci_bf1.json
+│   ├── skeeto_ci_bf2042.json
+│   ├── skeeto_ci_bf5.json
+│   ├── skeeto_ci_cf.json
+│   ├── skeeto_ci_cod.json
+│   ├── skeeto_ci_deltaforce.json
+│   ├── skeeto_ci_gvhbox_hitmarker.json      ← GVHBOX 普感反馈
+│   ├── skeeto_ci_l4d2.json
+│   ├── skeeto_ci_lxd_skull.json  ← 普感 · CF岚兮儿 赏金猎人_skull（玩家投稿，overlay=动态骷髅；id=ci_lxd_skull）
+│   ├── skeeto_ci_mix.json
+│   ├── skeeto_ci_overhaul.json  ← 普感 · Overhaul
+│   ├── skeeto_ci_ow.json
+│   ├── skeeto_ci_qy_skull.json  ← 普感 · CF晴雅_skull（玩家投稿，overlay=动态骷髅；id=ci_qy_skull）
+│   ├── skeeto_ci_skull.json
+│   ├── skeeto_ff_default.json  ← 友伤
+│   ├── skeeto_fx_default.json  ← 特殊击杀
+│   ├── skeeto_hj_kill.json  ← 普感·黑将击杀反馈
+│   ├── skeeto_hj_kill_si.json  ← 特感·黑将击杀反馈（复用普感贴图与音效）
+│   ├── skeeto_si_bf1_advanced.json
+│   ├── skeeto_si_bf2042_advanced.json
+│   ├── skeeto_si_cf.json
+│   ├── skeeto_si_cf_lightning.json
+│   ├── skeeto_si_deltaforce_advanced.json
+│   ├── skeeto_si_gvhbox_hitmarker.json      ← GVHBOX 特感反馈
+│   ├── skeeto_si_lightning.json
+│   ├── skeeto_si_love.json
+│   ├── skeeto_si_lxd_skull.json  ← 特感 · CF岚兮儿 赏金猎人 落雷_skull（玩家投稿；id=si_lxd_skull）
+│   ├── skeeto_si_qy_skull.json  ← 特感 · CF晴雅落雷_skull（玩家投稿；id=si_qy_skull）
+│   ├── skeeto_si_skull.json
+│   ├── skeeto_si_star.json
+│   └── skeeto_si_valorant.json
+
+├── sound/                                  ← 音效
+│   ├── sound.cache                         ← 音效缓存文件（封包时按合并后的音效生成，不覆盖为单包缓存）
+│   ├── cf_skeeto/
+│   │   ├── cf042/                         ← 「恶魔之兽」连杀、爆头、近战和爆炸击杀配音
+│   │   └── hud/
+│   │       └── bio_kill.wav               ← CF 生化击杀徽章提示音
+│   ├── emsc/                               ← 空仓射击提示（dryfire）
+│   │   ├── dryfire_pistol.mp3
+│   │   ├── dryfire_rifle.mp3
+│   │   └── dryfire_smg.mp3
+│   ├── lasc/                               ← 低弹药射击提示
+│   │   └── click.mp3
+│   ├── sis/                                ← 弹壳落地音（shell / pistol / shotgun / water，mp3 在本目录）
+│   │   └── bak/                            ← 霰弹壳备份
+│   ├── weapons/
+│   │   └── spent_mags/                     ← 空弹匣音
+│   │       ├── generic_water1.wav … generic_water8.wav
+│   │       ├── assault_rifles/
+│   │       ├── grenade_launcher/
+│   │       ├── handguns/
+│   │       ├── light_machinegun/
+│   │       ├── sniper_rifles/
+│   │       └── sub_machineguns/
+│   └── skeeto/
+│       ├── gvhbox_hitmarker/               ← GVHBOX 命中、爆头和特感击杀音效
+│       │   ├── hm_body_3.mp3 … hm_body_10.mp3
+│       │   ├── hm_head.mp3
+│       │   └── hm_sikill.mp3
+│       ├── ci/                             ← 普感击杀音（按游戏分目录）
+│       │   ├── apex / bf1 / bf2042 / bf5
+│       │   ├── cf / cod / deltaforce
+│       │   ├── hj_kill/                    ← 黑将击杀反馈
+│       │   ├── l4d2 / overhaul / ow
+│       │   ├── lxd/                        ← CF岚兮儿连杀语音
+│       │   └── qy/                         ← CF晴雅连杀语音
+│       ├── ff/
+│       │   └── hit.mp3
+│       ├── parry/                          ← 弹反短闪提示音（WAV；菜单可固定或随机）
+│       │   ├── bloodborne.wav
+│       │   ├── darksoul2.wav
+│       │   ├── darksouls3.wav
+│       │   ├── eldenring.wav
+│       │   └── sekiro.wav
+│       ├── reverb/                         ← 枪声房间混响
+│       │   └── room1.wav … room4.wav
+│       ├── scan/                           ← 扫描提示音
+│       │   └── scan.wav
+│       ├── si/                             ← 特感连杀
+│       │   ├── cf / lightning / love / star / valorant
+│       │   ├── lxd/                        ← CF岚兮儿特感语音
+│       │   └── qy/                         ← CF晴雅特感语音
+│       ├── safe/                           ← 安全区/休整区播放的音乐
+│       │   ├── spoiler_2077.mp3
+│       │   ├── roundabout_jojo.mp3
+│       │   ├── pvz.wav
+│       │   └── 支持非替换性新增，放了什么菜单就会显示什么，但要严格放在这个文件夹里.txt
+│       ├── skull/                          ← 骷髅反馈音
+│       │   ├── headshot.mp3 / hit.mp3 / hit_head.mp3 / kill.mp3
+│       ├── streak/                         ← 连杀语音等
+│       │   ├── battle_field.mp3
+│       │   ├── war_thunder.mp3
+│       │   └── 支持非替换性新增，放了什么菜单就会显示什么，但要严格放在这个文件夹里.txt
+│       └── the last man/                   ← 最后一人雨爱音轨
+│           └── rainie_love.mp3
+
+├── materials/
+│   ├── cf_mix_preview/
+│   │   └── badge/
+│   │       ├── 1610/                      ← 恶魔之兽动态徽章的 VMT（每组 30 帧）
+│   │       │   ├── badge_multi1/ … badge_multi6/
+│   │       │   └── badge_grenade/、badge_headshot/、badge_knife/
+│   │       └── *.vtf                      ← 上述材质引用的纹理
+│   ├── cf_skeeto/
+│   │   ├── crosshair/
+│   │   │   └── hit.vmt / hit.vtf          ← CF 动态准星的可选命中贴图
+│   │   └── hud/                           ← CF 生化／挑战的能量条、徽章、防化服等贴图
+│   ├── dmgnum_skeeto/                     ← 3D 伤害与击杀的三色骷髅（.vmt + .vtf）
+│   │   └── skull_green / skull_pink / skull_yellow
+│   ├── l4n_cs2killfeed/                   ← 击杀列表的 CS2 样式材质及共用爆头图标
+│   ├── effects/                            ← 尸体粒子消散占位材质（引擎硬编码路径）
+│   │   ├── combinemuzzle1.vmt / combinemuzzle1_nocull.vmt / combinemuzzle1_noz.vmt
+│   │   ├── combinemuzzle2.vmt / combinemuzzle2_nocull.vmt / combinemuzzle2_noz.vmt
+│   │   └── tesla_glow_noz.vmt              ← 缺了会出现紫白/紫黑格子
+│   ├── sprites/                            ← 同上（消散用）
+│   │   ├── blueglow1.vmt
+│   │   └── lgtning.vmt
+│   ├── skeeto/
+│   │   ├── gvhbox_damage_kills/            ← GVHBOX 3D 伤害与击杀素材（含 credits.txt）
+│   │   ├── gvhbox_hitmarker/               ← GVHBOX 动态命中反馈
+│   │   │   ├── hit_01 … hit_15             ← 命中，每帧含 .vmt 和 .vtf
+│   │   │   ├── head_01 … head_15           ← 爆头，每帧含 .vmt 和 .vtf
+│   │   │   ├── kill_01 … kill_15           ← 击杀，每帧含 .vmt 和 .vtf
+│   │   │   └── CREDITS.txt                 ← 素材来源与署名
+│   │   ├── ci/                             ← 普感击杀图标贴图（.vmt + .vtf）
+│   │   │   ├── apex / bf1 / bf2042 / bf5
+│   │   │   ├── cf / cod / cod2 / deltaforce / hj_kill
+│   │   │   └── l4d2 / overhaul / ow
+│   │   ├── pt/                             ← 头顶轨迹图标
+│   │   │   └── bf1 / bf2042 / deltaforce
+│   │   ├── si/                             ← 特感击杀图标
+│   │   │   ├── cf/
+│   │   │   └── valorant/                   ← 1kill … 5kill（.vmt + .vtf）
+│   │   ├── effects/                        ← 特殊击杀图标（爆头飞天等）
+│   │   ├── ff/                             ← 友伤图标 heavy / light
+│   │   ├── skull/                          ← 骷髅反馈图 headshot / hit / kill（岚兮儿/晴雅共用）
+│   │   └── xhair/                          ← 贴图准星（51 套，.vmt + .vtf）
+│   │       ├── anillo / biohazard / calavera / chevron / corazon / corchetes
+│   │       ├── cruz_fina / cruz_t / cyberpunk / holo_roja / lust_tattoo / mil_dot
+│   │       ├── neon_cian_rosa / neon_cyber / neon_doble / neon_sunset / neon_tri
+│   │       ├── pro / pro_amarilla / pro_amarilla_t / pro_cian_gruesa / pro_clasica
+│   │       ├── pro_contorno / pro_larga_cian / pro_mas_blanco
+│   │       ├── pro_micro_blanca / pro_micro_cian / pro_micro_verde
+│   │       ├── pro_punto_cuadrado / pro_punto_halo / pro_rosa_contorno
+│   │       ├── pro_t_rosa / pro_verde_punto / pulso / punto
+│   │       ├── rainbow_cross / red_circle
+│   │       ├── rgb_anillo / rgb_cruz / rgb_diamante / rgb_estrella / rgb_giro
+│   │       ├── rgb_hexagono / rgb_latido / rgb_pro / rgb_punto / rgb_triangulo
+│   │       ├── t_shape / tactica / vortice / vrchat
+│   └── skeeto_p_impact/                    ← 命中/击杀粒子材质（.vmt + .vtf）
+
+├── particles/                              ← 粒子
+│   ├── skeeto_particles.txt                ← Skeeto 粒子清单
+│   ├── necola_skeeto_killfeed.txt          ← Necola 粒子清单
+│   ├── cf_hit_icons.pcf
+│   ├── deltaforce_bf1_bf2042_si_icon.pcf
+│   ├── hstm_kill_fx.pcf
+│   ├── skeeto_impact.pcf
+│   ├── wllt_hit_icons.pcf
+│   ├── skeeto_bingshuangqiji.pcf           ← 岚兮儿落雷粒子
+│   ├── skeeto_golden.pcf
+│   ├── skeeto_ranjingzhidian.pcf
+│   ├── skeeto_red.pcf
+│   └── skeeto_zidianrongyan.pcf
+
+└── l4n/                                    ← L4N 粒子平台镜像（.pcf，无 txt）
+    └── particles/
+        ├── cf_hit_icons.pcf
+        ├── deltaforce_bf1_bf2042_si_icon.pcf
+        ├── hstm_kill_fx.pcf
+        ├── skeeto_impact.pcf
+        ├── wllt_hit_icons.pcf
+        ├── skeeto_bingshuangqiji.pcf
+        ├── skeeto_golden.pcf
+        ├── skeeto_ranjingzhidian.pcf
+        ├── skeeto_red.pcf
+        └── skeeto_zidianrongyan.pcf

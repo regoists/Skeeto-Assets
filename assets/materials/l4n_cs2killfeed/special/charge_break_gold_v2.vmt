@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$basetexture" "l4n_cs2killfeed/special/charge_break_gold_v2"
+ "$translucent" "1"
+ "$vertexcolor" "1"
+ "$vertexalpha" "1"
+ "$ignorez" "1"
+ "$nolod" "1"
+}

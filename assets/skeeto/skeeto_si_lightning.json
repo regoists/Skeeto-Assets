@@ -1,0 +1,56 @@
+{
+
+  "id": "si_lightning",
+
+  "name": "特感 · 落雷",
+
+  "channel": "si",
+
+  "sort": 30,
+
+  "streak": { "enabled": false, "wrap": 0, "priority": 0 },
+
+  "hit": {
+
+    "priority": 0,
+
+    "overlay": "skeeto/ci/ow/hit",
+
+    "particle": "skeeto_impact_electric_Pu",
+
+    "sound": "skeeto/ci/apex/hit.mp3",
+
+    "world": true
+
+  },
+
+  "kill": {
+
+    "priority": 10,
+
+    "overlay": "skeeto/ci/ow/kill",
+
+    "particle": "skeeto_impact_Lightning1_Pu",
+
+    "sound": "skeeto/si/lightning/kill.mp3",
+
+    "world": true
+
+  },
+
+  "headshot": {
+
+    "priority": 100,
+
+    "overlay": "skeeto/ci/ow/headshot",
+
+    "particle": "skeeto_impact_Lightning1_Pu",
+
+    "sound": "skeeto/si/lightning/headshot.mp3",
+
+    "world": true
+
+  }
+
+}
+

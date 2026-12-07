@@ -1,0 +1,17 @@
+patch
+{
+	include "materials/skeeto/ci/overhaul/shared_shader.vmt"
+	insert
+	{
+		$basetexture "skeeto/ci/overhaul/kill"
+		$translucent 1
+		$basetexturetransform "center .5 .5 scale 20 12.5 rotate 0 translate 0 0"
+		
+		$my_type 3	// texture type: 1 = hitï¼? = hit_headï¼? = killï¼? = headshot
+		$frame_rate 37
+		$start_frame 0
+		$end_frame 10
+		$no_loop 1	// not allowed loop, disappear after animation finished.
+		$duration 0	// max display time, less or equal 0 = no function
+	}
+}

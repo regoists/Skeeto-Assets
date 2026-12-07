@@ -1,0 +1,8 @@
+"SpriteCard"
+{
+	"$basetexture" "skeeto_P_impact/xx_pop_heart1a"
+	"$translucent" 1
+	"$vertexalpha" "1"
+	"$vertexcolor" "1"
+	"$overbrightfactor" "1"	
+}

@@ -1,0 +1,16 @@
+UnlitGeneric
+{
+$basetexture skeeto\xhair\red_circle
+//$translucent 1
+//$additive 1
+$translucent 1
+$decal 1
+$decalscale 0.250
+Proxies
+{
+AnimatedTexture
+{
+animatedTextureVar $basetexture
+animatedTextureFrameNumVar $frame
+animatedTextureFrameRate 17
+}

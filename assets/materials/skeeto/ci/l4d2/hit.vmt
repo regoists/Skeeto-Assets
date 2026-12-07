@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	"$basetexture" "skeeto/ci/l4d2/hit"
+	"$basetexturetransform" "center .5 .5 scale 32 16 rotate 0 translate 0 0"
+	"$additive" "1"
+	Proxies
+	{
+		AnimatedTexture
+		{
+			animatedTextureVar $basetexture
+			animatedTextureFrameNumVar $frame
+			animatedTextureFrameRate 30
+		}
+	}
+}

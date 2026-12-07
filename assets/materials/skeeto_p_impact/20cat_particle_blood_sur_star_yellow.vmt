@@ -1,0 +1,7 @@
+SpriteCard
+{
+$basetexture "skeeto_P_impact/20cat_Particle_Blood_Sur_Star_Yellow"
+$additive 1
+$vertexcolor 1
+$vertexalpha 1
+}

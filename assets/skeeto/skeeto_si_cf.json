@@ -1,0 +1,91 @@
+{
+  "id": "si_cf",
+  "name": "特感 · CF",
+  "channel": "si",
+  "sort": 20,
+  "streak": { "enabled": true, "wrap": 10, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/ow/hit",
+    "particle": "",
+    "sound": "skeeto/ci/ow/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_1kill",
+    "sound": "skeeto/si/cf/1kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/ow/headshot",
+    "particle": "hstm_cf_headshot",
+    "sound": "skeeto/si/cf/headshot.mp3"
+  },
+  "melee": {
+    "priority": 110,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_knifed",
+    "sound": "skeeto/si/cf/knifed.mp3"
+  },
+  "streak_1": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_1kill",
+    "sound": "skeeto/si/cf/1kill.mp3"
+  },
+  "streak_2": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_2kill",
+    "sound": "skeeto/si/cf/2kill.mp3"
+  },
+  "streak_3": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_3kill",
+    "sound": "skeeto/si/cf/3kill.mp3"
+  },
+  "streak_4": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_4kill",
+    "sound": "skeeto/si/cf/4kill.mp3"
+  },
+  "streak_5": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_5kill",
+    "sound": "skeeto/si/cf/5kill.mp3"
+  },
+  "streak_6": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_6kill",
+    "sound": "skeeto/si/cf/6kill.mp3"
+  },
+  "streak_7": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_7kill",
+    "sound": "skeeto/si/cf/7kill.mp3"
+  },
+  "streak_8": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_8kill",
+    "sound": "skeeto/si/cf/8kill.mp3"
+  },
+  "streak_9": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_9kill",
+    "sound": "skeeto/si/cf/9kill.mp3"
+  },
+  "streak_10": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "hstm_cf_10kill",
+    "sound": "skeeto/si/cf/10kill.mp3"
+  }
+}

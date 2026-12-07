@@ -1,0 +1,19 @@
+{
+  "id": "ff_default",
+  "name": "友伤 · 默认",
+  "channel": "ff",
+  "sort": 10,
+  "streak": { "enabled": false, "wrap": 0, "priority": 0 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ff/light",
+    "particle": "",
+    "sound": "skeeto/ff/hit.mp3"
+  },
+  "kill": {
+    "priority": 0,
+    "overlay": "skeeto/ff/heavy",
+    "particle": "",
+    "sound": "skeeto/ff/hit.mp3"
+  }
+}

@@ -1,0 +1,312 @@
+UnlitGeneric
+{
+	$basetexture ""
+	$translucent 0
+	
+	$ignorez 1
+	$no_fullbright 1
+	$nocull 1
+	$nofog 1
+	$nomip 1
+	$nocompress 1
+	$nolod 1
+	
+	
+	$time 0
+	$frame_start_time 0
+	$is_time 0
+	$past_time 0
+	$is_last_frame 0
+	$need_hide 0
+	$frame_hide 0
+	$debug_state 0
+	
+	$con_var 0
+	$hit_count 0
+	$last_count 0
+	$new_marker 0
+	$need_reset 0
+	
+	$marker_type 0
+	$not_choose_me 0
+	
+	$zero 0
+	$one 1
+	$type_factor 10
+	
+	$ramp_frame 0
+	$ramp_corr 0
+	$temp_frame 0
+	
+	$my_type 0
+	$frame_rate 0
+	$start_frame 0
+	$end_frame 1
+	$no_loop 0
+	$duration 0
+	$new_dynamic_effect 1
+	
+	
+	Proxies
+	{
+		CurrentTime
+		{
+			resultVar $time
+		}
+
+		// Continuous ramp. Because ramp_corr is reset above on a new hit,
+		// temp_frame starts at start_frame for that same update.
+		LinearRamp
+		{
+			rate $frame_rate
+			resultVar $ramp_frame
+		}
+
+		// Read the hit counter FIRST, so a new hit can reset the ramp
+		// before the frame for this proxy update is calculated.
+		ConVar
+		{
+			convar name2
+			resultVar $con_var
+		}
+
+		Multiply
+		{
+			srcVar1 $con_var
+			srcVar2 $one
+			resultVar $con_var
+		}
+
+		Int
+		{
+			srcVar1 $con_var
+			resultVar $hit_count
+		}
+
+		Subtract
+		{
+			srcVar1 $hit_count
+			srcVar2 $last_count
+			resultVar $new_marker
+		}
+
+		Abs
+		{
+			srcVar1 $new_marker
+			resultVar $new_marker
+		}
+
+		// New hit: restart both the animation clock and the ramp correction.
+		LessOrEqual
+		{
+			srcVar1 $new_marker
+			srcVar2 $zero
+			resultVar $frame_start_time
+			greaterVar $time
+			LessEqualVar $frame_start_time
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $new_marker
+			srcVar2 $zero
+			resultVar $ramp_corr
+			greaterVar $ramp_frame
+			LessEqualVar $ramp_corr
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $new_marker
+			srcVar2 $zero
+			resultVar $frame_hide
+			greaterVar $zero
+			LessEqualVar $frame_hide
+		}
+
+		Equals
+		{
+			srcVar1 $hit_count
+			resultVar $last_count
+		}
+
+
+		// Keep the correction from exceeding the ramp.
+		LessOrEqual
+		{
+			srcVar1 $ramp_corr
+			srcVar2 $ramp_frame
+			resultVar $ramp_corr
+			greaterVar $ramp_frame
+			LessEqualVar $ramp_corr
+		}
+
+		Subtract
+		{
+			srcVar1 $ramp_frame
+			srcVar2 $ramp_corr
+			resultVar $temp_frame
+		}
+
+		Add
+		{
+			srcVar1 $temp_frame
+			srcVar2 $start_frame
+			resultVar $temp_frame
+		}
+
+		// if (end_frame <= temp_frame) is_last_frame = 1 else 0
+		LessOrEqual
+		{
+			srcVar1 $end_frame
+			srcVar2 $temp_frame
+			resultVar $is_last_frame
+			LessEqualVar $one
+			greaterVar $zero
+		}
+
+		Multiply
+		{
+			srcVar1 $is_last_frame
+			srcVar2 $new_dynamic_effect
+			resultVar $need_hide
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $need_hide
+			srcVar2 $zero
+			resultVar $frame_hide
+			greaterVar $no_loop
+			LessEqualVar $frame_hide
+		}
+
+		// Duration remains an optional independent hide condition.
+		Subtract
+		{
+			srcVar1 $time
+			srcVar2 $frame_start_time
+			resultVar $past_time
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $duration
+			srcVar2 $past_time
+			resultVar $is_time
+			LessEqualVar $one
+			greaterVar $zero
+		}
+
+		Multiply
+		{
+			srcVar1 $is_time
+			srcVar2 $duration
+			resultVar $is_time
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $is_time
+			srcVar2 $zero
+			resultVar $frame_hide
+			greaterVar $one
+			LessEqualVar $frame_hide
+		}
+
+		Frac
+		{
+			srcVar1 $con_var
+			resultVar $marker_type
+		}
+
+		Multiply
+		{
+			srcVar1 $marker_type
+			srcVar2 $type_factor
+			resultVar $marker_type
+		}
+
+		Int
+		{
+			srcVar1 $marker_type
+			resultVar $marker_type
+		}
+
+		ConVar
+		{
+			convar hit_marker_debug
+			resultVar $debug_state
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $debug_state
+			srcVar2 $zero
+			resultVar $marker_type
+			greaterVar $debug_state
+			LessEqualVar $marker_type
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $debug_state
+			srcVar2 $zero
+			resultVar $frame_hide
+			greaterVar $zero
+			LessEqualVar $frame_hide
+		}
+
+		Subtract
+		{
+			srcVar1 $my_type
+			srcVar2 $marker_type
+			resultVar $not_choose_me
+		}
+
+		Abs
+		{
+			srcVar1 $not_choose_me
+			resultVar $not_choose_me
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $not_choose_me
+			srcVar2 $zero
+			resultVar $frame_hide
+			greaterVar $one
+			LessEqualVar $frame_hide
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $frame_hide
+			srcVar2 $zero
+			resultVar $alpha
+			greaterVar $zero
+			LessEqualVar $one
+		}
+
+		// On completion, lock the correction to the current ramp value and
+		// present the configured start frame for the final proxy update.
+		LessOrEqual
+		{
+			srcVar1 $is_last_frame
+			srcVar2 $zero
+			resultVar $ramp_corr
+			greaterVar $ramp_frame
+			LessEqualVar $ramp_corr
+		}
+
+		LessOrEqual
+		{
+			srcVar1 $is_last_frame
+			srcVar2 $zero
+			resultVar $frame
+			greaterVar $start_frame
+			LessEqualVar $temp_frame
+		}
+	}
+
+}

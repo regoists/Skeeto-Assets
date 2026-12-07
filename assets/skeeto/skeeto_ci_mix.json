@@ -1,0 +1,25 @@
+{
+  "id": "ci_bfmix",
+  "name": "普感 · bf",
+  "channel": "ci",
+  "sort": 10,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/bf1/hit",
+    "particle": "",
+    "sound": "skeeto/ci/bf5/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/ow/kill",
+    "particle": "",
+    "sound": "skeeto/ci/bf5/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/ow/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/bf1/headshot.mp3"
+  }
+}

@@ -1,0 +1,13 @@
+particles_manifest
+{
+	file	"particles/hstm_kill_fx.pcf"
+	file	"particles/cf_hit_icons.pcf"
+	file	"particles/wllt_hit_icons.pcf"
+	file	"particles/skeeto_impact.pcf"
+	file	"particles/deltaforce_bf1_bf2042_si_icon.pcf"
+	file	"particles/skeeto_golden.pcf"
+	file	"particles/skeeto_red.pcf"
+	file	"particles/skeeto_bingshuangqiji.pcf"
+	file	"particles/skeeto_ranjingzhidian.pcf"
+	file	"particles/skeeto_zidianrongyan.pcf"
+}

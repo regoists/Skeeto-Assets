@@ -1,0 +1,31 @@
+{
+  "id": "ci_cf",
+  "name": "普感 · CF",
+  "channel": "ci",
+  "sort": 30,
+  "streak": { "enabled": false, "wrap": 0, "priority": 10 },
+  "hit": {
+    "priority": 0,
+    "overlay": "skeeto/ci/cf/hit",
+    "particle": "",
+    "sound": "skeeto/ci/cf/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "overlay": "skeeto/ci/cf/kill",
+    "particle": "",
+    "sound": "skeeto/ci/cf/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "overlay": "skeeto/ci/cf/headshot",
+    "particle": "",
+    "sound": "skeeto/ci/cf/headshot.mp3"
+  }  ,
+  "melee": {
+    "priority": 110,
+    "overlay": "skeeto/ci/cf/melee",
+    "particle": "",
+    "sound": "skeeto/ci/cf/melee.mp3"
+  }
+}
