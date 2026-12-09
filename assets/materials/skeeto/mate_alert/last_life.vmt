@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+    "$basetexture" "skeeto/mate_alert/last_life"
+    "$translucent" "1"
+    "$vertexcolor" "1"
+    "$vertexalpha" "1"
+    "$ignorez" "1"
+    "$nofog" "1"
+}
