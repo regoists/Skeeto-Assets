@@ -146,6 +146,10 @@ Skeeto预设素材包/                          ← Skeeto 预设素材 VPK 根�
 │   │   ├── effects/                        ← 特殊击杀图标（爆头飞天等）
 │   │   ├── ff/                             ← 友伤图标 heavy / light
 │   │   ├── skull/                          ← 骷髅反馈图 headshot / hit / kill（岚兮儿/晴雅共用）
+│   │   ├── world_notice/                  ← 世界 HUD 的七种技巧提示图标（每种 .vmt + .vtf）
+│   │   │   ├── skeet / melee_skeet          ← 空爆、刀爆
+│   │   │   ├── level / tongue_cut           ← 刀牛、断舌
+│   │   │   └── crown / perfect_crown / melee_crown  ← Witch 普通枪杀、一枪秒杀、近战击杀
 │   │   └── xhair/                          ← 贴图准星（51 套，.vmt + .vtf）
 │   │       ├── anillo / biohazard / calavera / chevron / corazon / corchetes
 │   │       ├── cruz_fina / cruz_t / cyberpunk / holo_roja / lust_tattoo / mil_dot
