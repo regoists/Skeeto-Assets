@@ -149,7 +149,10 @@ Skeeto预设素材包/                          ← Skeeto 预设素材 VPK 根�
 │   │   ├── instruments/                    ← 自定义 HUD 仪表底板（每种 .vmt + .vtf）
 │   │   │   ├── speed                       ← 速度表
 │   │   │   ├── round_timer                 ← 局内计时器
-│   │   │   └── world_clock                 ← 世界时间
+│   │   │   ├── world_clock                 ← 世界时间
+│   │   │   ├── network                   ← 网络参数
+│   │   │   ├── memory                    ← 内存显示
+│   │   │   └── elims                     ← 击杀统计
 │   │   ├── mate_alert/                     ← 队友通知卡（每种 .vmt + .vtf）
 │   │   │   ├── last_life                   ← 队友黑白
 │   │   │   ├── low_health                  ← 队友低血量
