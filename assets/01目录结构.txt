@@ -146,6 +146,9 @@ Skeeto预设素材包/                          ← Skeeto 预设素材 VPK 根�
 │   │   ├── effects/                        ← 特殊击杀图标（爆头飞天等）
 │   │   ├── ff/                             ← 友伤图标 heavy / light
 │   │   ├── skull/                          ← 骷髅反馈图 headshot / hit / kill（岚兮儿/晴雅共用）
+│   │   ├── interaction/                    ← 世界 HUD 与自定义 HUD 互动进度贴图（每种 .vmt + .vtf）
+│   │   │   ├── style_1                     ← 绷带扣
+│   │   │   └── style_2                     ← 银盐曝光条（默认）
 │   │   ├── instruments/                    ← 自定义 HUD 仪表底板（每种 .vmt + .vtf）
 │   │   │   ├── speed                       ← 速度表
 │   │   │   ├── round_timer                 ← 局内计时器
