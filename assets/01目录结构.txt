@@ -149,6 +149,8 @@ Skeeto预设素材包/                          ← Skeeto 预设素材 VPK 根�
 │   │   ├── killstreak/                     # 特感连杀 HUD 底板（每套 .vmt + .vtf）
 │   │   │   ├── style_1                     # 赤红爪痕（默认）
 │   │   │   ├── style_2                     # 紫色断层
+│   │   ├── shove/                          # 推击疲劳 HUD 外壳、菱形和冷却条
+│   │   │   └── fatigue                     # 推击疲劳图集 .vmt + .vtf
 │   │   ├── interaction/                    ← 世界 HUD 与自定义 HUD 互动进度贴图（每种 .vmt + .vtf）
 │   │   │   ├── style_1                     ← 绷带扣
 │   │   │   └── style_2                     ← 银盐曝光条（默认）
