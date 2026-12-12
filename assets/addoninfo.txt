@@ -1,0 +1,10 @@
+"AddonInfo"
+{
+    "addonSteamAppID"       "550"
+    "addonTitle"            "Skeeto Preset Assets"
+    "addonVersion"          "1.0"
+    "addonAuthor"           "regoists"
+    "addonURL0"             "https://github.com/regoists/Skeeto-Assets"
+    "addonDescription"      "Preset materials, HUD textures, sounds, and particles. Requires Skeeto Core."
+    "addonContent_Sound"    "1"
+}
