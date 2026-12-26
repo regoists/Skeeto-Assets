@@ -1,0 +1,26 @@
+{
+  "id": "si_adapt_bo7_audio_r11",
+  "name": "特感 · BO7 · 仅音效",
+  "channel": "si",
+  "sort": 222,
+  "streak": {
+    "enabled": false,
+    "wrap": 0
+  },
+  "hit": {
+    "priority": 0,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/headshot.mp3"
+  },
+  "hit_head": {
+    "priority": 0,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/hit_head.mp3"
+  }
+}

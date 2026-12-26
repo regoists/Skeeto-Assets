@@ -1,0 +1,14 @@
+"UnlitGeneric"
+{
+    "$basetexture" "skeeto/bo7_refined_r11/shared/hit_01"
+    "$translucent" "1"
+    "$alpha" "1"
+
+    "$ignorez" "1"
+    "$no_fullbright" "1"
+    "$nofog" "1"
+    "$nocull" "1"
+    "$nomip" "1"
+    "$nolod" "1"
+    "$basetexturetransform" "center .5 .5 scale 26.66666667 15.00000000 rotate 0 translate 0.00000000 0.00000000"
+}

@@ -1,0 +1,102 @@
+{
+  "id": "ci_adapt_bo7_full_r11",
+  "name": "普感 · BO7 · 红色图标 + 音效",
+  "channel": "ci",
+  "sort": 220,
+  "streak": {
+    "enabled": false,
+    "wrap": 0
+  },
+  "hit": {
+    "priority": 0,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/hit.mp3",
+    "overlay_sequence": [
+      "skeeto/bo7_refined_r11/shared/hit_00",
+      "skeeto/bo7_refined_r11/shared/hit_01",
+      "skeeto/bo7_refined_r11/shared/hit_02",
+      "skeeto/bo7_refined_r11/shared/hit_03",
+      "skeeto/bo7_refined_r11/shared/hit_04",
+      "skeeto/bo7_refined_r11/shared/hit_05",
+      "skeeto/bo7_refined_r11/shared/hit_06",
+      "skeeto/bo7_refined_r11/shared/hit_07",
+      "skeeto/bo7_refined_r11/shared/hit_08",
+      "skeeto/bo7_refined_r11/shared/hit_09",
+      "skeeto/bo7_refined_r11/shared/hit_10",
+      "skeeto/bo7_refined_r11/shared/hit_11",
+      "skeeto/bo7_refined_r11/shared/hit_12",
+      "skeeto/bo7_refined_r11/shared/hit_13",
+      "skeeto/bo7_refined_r11/shared/hit_14"
+    ],
+    "overlay_step_ms": 33,
+    "overlay_ms": 500
+  },
+  "kill": {
+    "priority": 10,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/kill.mp3",
+    "overlay_sequence": [
+      "skeeto/bo7_refined_r11/ci/kill_00",
+      "skeeto/bo7_refined_r11/ci/kill_01",
+      "skeeto/bo7_refined_r11/ci/kill_02",
+      "skeeto/bo7_refined_r11/ci/kill_03",
+      "skeeto/bo7_refined_r11/ci/kill_04",
+      "skeeto/bo7_refined_r11/ci/kill_05",
+      "skeeto/bo7_refined_r11/ci/kill_06",
+      "skeeto/bo7_refined_r11/ci/kill_07",
+      "skeeto/bo7_refined_r11/ci/kill_08",
+      "skeeto/bo7_refined_r11/ci/kill_09",
+      "skeeto/bo7_refined_r11/ci/kill_10",
+      "skeeto/bo7_refined_r11/ci/kill_11",
+      "skeeto/bo7_refined_r11/ci/kill_12",
+      "skeeto/bo7_refined_r11/ci/kill_13",
+      "skeeto/bo7_refined_r11/ci/kill_14"
+    ],
+    "overlay_step_ms": 33,
+    "overlay_ms": 500
+  },
+  "headshot": {
+    "priority": 100,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/headshot.mp3",
+    "overlay_sequence": [
+      "skeeto/bo7_refined_r11/ci/headshot_00",
+      "skeeto/bo7_refined_r11/ci/headshot_01",
+      "skeeto/bo7_refined_r11/ci/headshot_02",
+      "skeeto/bo7_refined_r11/ci/headshot_03",
+      "skeeto/bo7_refined_r11/ci/headshot_04",
+      "skeeto/bo7_refined_r11/ci/headshot_05",
+      "skeeto/bo7_refined_r11/ci/headshot_06",
+      "skeeto/bo7_refined_r11/ci/headshot_07",
+      "skeeto/bo7_refined_r11/ci/headshot_08",
+      "skeeto/bo7_refined_r11/ci/headshot_09",
+      "skeeto/bo7_refined_r11/ci/headshot_10",
+      "skeeto/bo7_refined_r11/ci/headshot_11",
+      "skeeto/bo7_refined_r11/ci/headshot_12",
+      "skeeto/bo7_refined_r11/ci/headshot_13",
+      "skeeto/bo7_refined_r11/ci/headshot_14"
+    ],
+    "overlay_step_ms": 33,
+    "overlay_ms": 500
+  },
+  "hit_head": {
+    "priority": 0,
+    "sound": "skeeto/adapt_bo7_mw19_r2/bo7/hit_head.mp3",
+    "overlay_sequence": [
+      "skeeto/bo7_refined_r11/shared/hit_head_00",
+      "skeeto/bo7_refined_r11/shared/hit_head_01",
+      "skeeto/bo7_refined_r11/shared/hit_head_02",
+      "skeeto/bo7_refined_r11/shared/hit_head_03",
+      "skeeto/bo7_refined_r11/shared/hit_head_04",
+      "skeeto/bo7_refined_r11/shared/hit_head_05",
+      "skeeto/bo7_refined_r11/shared/hit_head_06",
+      "skeeto/bo7_refined_r11/shared/hit_head_07",
+      "skeeto/bo7_refined_r11/shared/hit_head_08",
+      "skeeto/bo7_refined_r11/shared/hit_head_09",
+      "skeeto/bo7_refined_r11/shared/hit_head_10",
+      "skeeto/bo7_refined_r11/shared/hit_head_11",
+      "skeeto/bo7_refined_r11/shared/hit_head_12",
+      "skeeto/bo7_refined_r11/shared/hit_head_13",
+      "skeeto/bo7_refined_r11/shared/hit_head_14"
+    ],
+    "overlay_step_ms": 33,
+    "overlay_ms": 500
+  }
+}

@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+    "$basetexture" "skeeto/bf6_secularz_r1/kill_03"
+    "$translucent" "1"
+    "$ignorez" "1"
+    "$nocull" "1"
+    "$nofog" "1"
+    "$basetexturetransform" "center .5 .5 scale 15.5625000000 8.7539062500 rotate 0 translate 0 0"
+}

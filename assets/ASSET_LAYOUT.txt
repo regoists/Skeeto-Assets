@@ -222,3 +222,31 @@
         ├── skeeto_ranjingzhidian.pcf
         ├── skeeto_red.pcf
         └── skeeto_zidianrongyan.pcf
+
+补充预设 · BO7 / MW19 / BF6（13 套）
+skeeto/skeeto_ci_adapt_bo7_audio_r11.json  ← 普感 · BO7 · 仅音效
+skeeto/skeeto_ci_adapt_bo7_full_r11.json  ← 普感 · BO7 · 红色图标 + 音效
+skeeto/skeeto_ci_adapt_mw19_audio_r11.json  ← 普感 · MW19 · 仅音效
+skeeto/skeeto_ci_adapt_mw19_full_r11.json  ← 普感 · MW19 · 经典图标 + 音效
+skeeto/skeeto_ci_bf6_secularz_audio_r1.json  ← 普感 · BF6 · 仅音效
+skeeto/skeeto_ci_bf6_secularz_full_r1.json  ← 普感 · BF6 · 橙色图标 + 音效
+skeeto/skeeto_si_adapt_bo7_audio_r11.json  ← 特感 · BO7 · 仅音效
+skeeto/skeeto_si_adapt_bo7_full_r11.json  ← 特感 · BO7 · 亮芯金图标 + 音效
+skeeto/skeeto_si_adapt_mw19_audio_r11.json  ← 特感 · MW19 · 仅音效
+skeeto/skeeto_si_adapt_mw19_full_r11.json  ← 特感 · MW19 · 经典图标 + 音效
+skeeto/skeeto_si_bf6_bo7_gold_r2.json  ← 特感 · BF6 · 亮芯金图标 + 音效
+skeeto/skeeto_si_bf6_secularz_audio_r1.json  ← 特感 · BF6 · 仅音效
+skeeto/skeeto_si_bf6_secularz_full_r1.json  ← 特感 · BF6 · 橙色图标 + 音效
+材质与音效目录（相对 VPK 根目录）
+materials/skeeto/bf6_gold_r2
+materials/skeeto/bf6_secularz_r1
+materials/skeeto/bo7_mw19_static_r7/mw19
+materials/skeeto/bo7_refined_r11/ci
+materials/skeeto/bo7_refined_r11/shared
+materials/skeeto/bo7_refined_r11/si
+sound/skeeto/adapt_bo7_mw19_r2/bo7
+sound/skeeto/adapt_bo7_mw19_r2/mw19
+sound/skeeto/bf6_secularz_r1
+BO7 原作者 Jakiy，MW19 原作者 itsmjalberto。
+BF6 图标与动画 Jakiy，录音与音效整合 SeCularz，Skeeto 适配、亮芯金改色与整合 康米尔。
+三套预设均支持「命中头部反馈」。MW19 的头部命中和普通命中原声音频相同。与旧独立包共用样式 ID，请勿同时加载。

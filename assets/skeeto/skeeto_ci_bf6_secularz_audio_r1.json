@@ -1,0 +1,26 @@
+{
+  "id": "ci_bf6_secularz_audio_r1",
+  "name": "普感 · BF6 · 仅音效",
+  "channel": "ci",
+  "sort": 241,
+  "streak": {
+    "enabled": false,
+    "wrap": 0
+  },
+  "hit": {
+    "priority": 0,
+    "sound": "skeeto/bf6_secularz_r1/hit.mp3"
+  },
+  "kill": {
+    "priority": 10,
+    "sound": "skeeto/bf6_secularz_r1/kill.mp3"
+  },
+  "headshot": {
+    "priority": 100,
+    "sound": "skeeto/bf6_secularz_r1/headshot.mp3"
+  },
+  "hit_head": {
+    "priority": 0,
+    "sound": "skeeto/bf6_secularz_r1/hit_head.mp3"
+  }
+}
