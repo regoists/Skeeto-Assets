@@ -222,7 +222,3 @@
         ├── skeeto_ranjingzhidian.pcf
         ├── skeeto_red.pcf
         └── skeeto_zidianrongyan.pcf
-
-MW4 / BF6 HUD (@whistle003)
-materials/skeeto/hud/tactical.vmt
-materials/skeeto/hud/tactical.vtf  —  数字、武器名称、备用图标、血条及高亮遮罩 / digits, captions, icon fallbacks, health and selection masks
