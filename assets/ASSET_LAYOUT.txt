@@ -167,19 +167,33 @@
 │   │   │   ├── rock_skeet                            ← 爆石
 │   │   │   ├── tank_slayer                           ← 自己击杀 Tank 的徽章
 │   │   │   └── black_white                           ← 世界 HUD 与自定义 HUD 共用的黑白裂心
-│   │   └── xhair/                                    ← 贴图准星（51 套，.vmt + .vtf）
-│   │       ├── anillo / biohazard / calavera / chevron / corazon / corchetes
-│   │       ├── cruz_fina / cruz_t / cyberpunk / holo_roja / lust_tattoo / mil_dot
-│   │       ├── neon_cian_rosa / neon_cyber / neon_doble / neon_sunset / neon_tri
-│   │       ├── pro / pro_amarilla / pro_amarilla_t / pro_cian_gruesa / pro_clasica
-│   │       ├── pro_contorno / pro_larga_cian / pro_mas_blanco
-│   │       ├── pro_micro_blanca / pro_micro_cian / pro_micro_verde
-│   │       ├── pro_punto_cuadrado / pro_punto_halo / pro_rosa_contorno
-│   │       ├── pro_t_rosa / pro_verde_punto / pulso / punto
-│   │       ├── rainbow_cross / red_circle
-│   │       ├── rgb_anillo / rgb_cruz / rgb_diamante / rgb_estrella / rgb_giro
-│   │       ├── rgb_hexagono / rgb_latido / rgb_pro / rgb_punto / rgb_triangulo
-│   │       └── t_shape / tactica / vortice / vrchat
+│   │   └── xhair/                                    ← 贴图准星（101 套，.vmt + .vtf）
+│   │       ├── BO6（17 款，文件名前缀 bo6_）
+│   │       │   ├── 90splaid / christmas / occult / s2special / s35jcrafts
+│   │       │   ├── s35ssword / s3brush / s3carver / s3comics / s3ev7a
+│   │       │   ├── s45pday / s55beach / s55queen / s5alterego / s6upside
+│   │       │   └── tactvamp / transparent
+│   │       ├── BO7（33 款，文件名前缀 bo7_）
+│   │       │   ├── aerial / general / s15inventor / s15science / s15soupedup
+│   │       │   ├── s1mechaeagle / s25guild / s25milspace / s2cshift / s2darkbook
+│   │       │   ├── s2rechargue / s2teleport / s35bloodflow / s35pcydon / s35pyroman
+│   │       │   ├── s35silverzm / s3aghillie / s3bamboo / s45organ / s45slim
+│   │       │   ├── s4tarot / s55cosmich / s5bwred / s5dronelab / s5dshake
+│   │       │   ├── s6alien / s6break / s6clowns / s6lucky / s6mayhem
+│   │       │   └── s6ppatch / s6wilder / spider
+│   │       └── 原有预设（51 款）
+│   │           ├── anillo / biohazard / calavera / chevron / corazon / corchetes
+│   │           ├── cruz_fina / cruz_t / cyberpunk / holo_roja / lust_tattoo / mil_dot
+│   │           ├── neon_cian_rosa / neon_cyber / neon_doble / neon_sunset / neon_tri
+│   │           ├── pro / pro_amarilla / pro_amarilla_t / pro_cian_gruesa / pro_clasica
+│   │           ├── pro_contorno / pro_larga_cian / pro_mas_blanco
+│   │           ├── pro_micro_blanca / pro_micro_cian / pro_micro_verde
+│   │           ├── pro_punto_cuadrado / pro_punto_halo / pro_rosa_contorno
+│   │           ├── pro_t_rosa / pro_verde_punto / pulso / punto
+│   │           ├── rainbow_cross / red_circle
+│   │           ├── rgb_anillo / rgb_cruz / rgb_diamante / rgb_estrella / rgb_giro
+│   │           ├── rgb_hexagono / rgb_latido / rgb_pro / rgb_punto / rgb_triangulo
+│   │           └── t_shape / tactica / vortice / vrchat
 │   └── skeeto_p_impact/                              ← 命中/击杀粒子材质（.vmt + .vtf）
 
 ├── particles/                                        ← 粒子
